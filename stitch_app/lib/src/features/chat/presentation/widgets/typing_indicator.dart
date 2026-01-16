@@ -127,7 +127,7 @@ class _TypingIndicatorState extends State<TypingIndicator>
       width: 36,
       height: 36,
       decoration: BoxDecoration(
-        color: color.withOpacity(0.1),
+        color: color.withValues(alpha: 0.1),
         borderRadius: BorderRadius.circular(12),
       ),
       child: Icon(_getAgentIcon(), size: 20, color: color),

@@ -135,7 +135,7 @@ class _ChatListItem extends StatelessWidget {
         width: 52,
         height: 52,
         decoration: BoxDecoration(
-          color: isAiMeeting ? AppColors.harryGreen.withOpacity(0.1) : AppColors.primary.withOpacity(0.1),
+          color: isAiMeeting ? AppColors.harryGreen.withValues(alpha: 0.1) : AppColors.primary.withValues(alpha: 0.1),
           borderRadius: BorderRadius.circular(16),
         ),
         child: Icon(
