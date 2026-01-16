@@ -5,8 +5,8 @@ from app.config import settings
 def get_gemini_model(temperature: float = 0.7):
     """Gemini 2.0 Flash 모델 인스턴스 반환"""
     return ChatGoogleGenerativeAI(
-        model="gemini-2.0-flash-exp",
-        google_api_key=settings.GEMINI_API_KEY,
+        model="gemini-2.0-flash",
+        google_api_key=settings.GOOGLE_API_KEY,
         temperature=temperature,
         convert_system_message_to_human=True
     )
